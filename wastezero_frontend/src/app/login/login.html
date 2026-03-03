@@ -1,0 +1,38 @@
+<div class="auth-wrapper">
+
+  <!-- LEFT SIDE LOGIN -->
+  <div class="login-container">
+
+    <h2>Login</h2>
+
+    <form (ngSubmit)="login()">
+
+      <label>Email</label>
+      <input
+        type="email"
+        name="email"
+        [(ngModel)]="email"
+        required>
+
+      <label>Password</label>
+      <input
+        type="password"
+        name="password"
+        [(ngModel)]="password"
+        required>
+
+      <button type="submit">Login</button>
+
+    </form>
+
+    <p>
+      Don't have an account?
+      <a routerLink="/register">Register</a>
+    </p>
+
+  </div>
+
+  <!-- RIGHT SIDE CONTENT -->
+  <app-auth-info></app-auth-info>
+
+</div>

@@ -1,0 +1,31 @@
+require("dotenv").config();
+
+const express = require("express");
+const mongoose = require("mongoose");
+const cors = require("cors");
+
+const app = express();
+
+app.use(cors());
+app.use(express.json());
+
+/* ROUTES */
+const authRoutes = require("./routes/authRoutes");
+app.use("/api/auth", authRoutes);
+
+/* TEST ROUTE */
+app.get("/", (req, res) => {
+  res.send("API Running ✅");
+});
+
+/* DATABASE */
+mongoose.connect(process.env.MONGO_URI)
+.then(() => {
+    console.log("✅ MongoDB Connected to zerowaste");
+})
+.catch(err => console.log(err));
+
+/* SERVER */
+app.listen(5000, () => {
+  console.log("Server running on port 5000");
+});

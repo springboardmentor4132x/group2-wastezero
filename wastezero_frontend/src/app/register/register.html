@@ -1,0 +1,79 @@
+<div class="auth-wrapper">
+
+  <!-- LEFT SIDE REGISTER -->
+  <div class="registration-container">
+
+    <h2>Create a new account</h2>
+
+    <form (ngSubmit)="register()">
+
+      <input
+        type="text"
+        name="name"
+        [(ngModel)]="name"
+        placeholder="Full Name"
+        required>
+
+      <input
+        type="email"
+        name="email"
+        [(ngModel)]="email"
+        placeholder="Email"
+        required>
+
+      <input
+        type="text"
+        name="username"
+        [(ngModel)]="username"
+        placeholder="Username"
+        required>
+
+      <input
+        type="password"
+        name="password"
+        [(ngModel)]="password"
+        placeholder="Password"
+        required>
+
+      <input
+        type="password"
+        name="confirmPassword"
+        [(ngModel)]="confirmPassword"
+        placeholder="Confirm Password"
+        required>
+
+      <select
+        name="role"
+        [(ngModel)]="role"
+        required>
+
+        <option value="">Select Role</option>
+        <option>User</option>
+        <option>Volunteer</option>
+        <option>Admin</option>
+
+      </select>
+
+      <input
+        type="text"
+        name="location"
+        [(ngModel)]="location"
+        placeholder="Location"
+        required>
+
+      <button type="submit">
+        Register
+      </button>
+
+    </form>
+
+    <p>
+      Already have an account?
+      <a routerLink="/login">Login</a>
+    </p>
+  </div>
+  
+  <!-- RIGHT SIDE SAME CONTENT -->
+  <app-auth-info></app-auth-info>
+
+</div>

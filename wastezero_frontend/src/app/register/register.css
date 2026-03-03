@@ -1,0 +1,132 @@
+/* ---------- Page Background ---------- */
+body {
+  background: linear-gradient(135deg, #e8f5e9, #f1f8f4);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* ---------- Center Container ---------- */
+form {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 35px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+/* ---------- Heading ---------- */
+h2 {
+  text-align: center;
+  color: #2e7d32;
+  margin-bottom: 25px;
+}
+
+/* ---------- Two Column Layout ---------- */
+form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+/* Make button + login text full width */
+button,
+.login-text {
+  grid-column: span 2;
+}
+
+/* ---------- Inputs ---------- */
+input,
+select {
+  width: 80%;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #c8e6c9;
+  background: #f9fdf9;
+  transition: 0.3s;
+  font-size: 13px;
+}
+
+input:focus,
+select:focus {
+  border-color: #43a047;
+  outline: none;
+  box-shadow: 0 0 6px rgba(67,160,71,0.3);
+}
+
+/* ---------- Register Button ---------- */
+button {
+  background: linear-gradient(90deg,#2e7d32,#66bb6a);
+  color: white;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+/* ---------- Login Link ---------- */
+.login-text {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.login-text a {
+  color: #2e7d32;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.login-text a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  form {
+    grid-template-columns: 1fr;
+  }
+
+  button,
+  .login-text {
+    grid-column: span 1;
+  }
+}
+form {
+  max-width: 700px;
+}
+
+input,
+select {
+  padding: 6px 8px;
+  font-size: 13px;
+}
+.auth-wrapper {
+  display: flex;
+  height: 100vh;
+}
+
+/* LEFT SIDE */
+.registration-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px;
+  background: #f1f8f4;
+}
+
+/* RIGHT SIDE */
+.info-container {
+  flex: 1;
+  background: linear-gradient(135deg, #2e7d32, #66bb6a);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
